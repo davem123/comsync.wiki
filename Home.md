@@ -1,0 +1,1 @@
+comsync is an Atmel XMEGA-based 4-channel synchronized pulse generator. There is one master clock and three slave clocks. The pulse width and period of all four clocks are adjustable. In addition, the delay between the leading edge of the master pulse and the leading edges of the three slave clocks can be individually adjusted.
