@@ -3,13 +3,14 @@ Port settings: 9600 8N1
 
 ###Command format
 "[command],[parameter1],[parameterN]<cr>"
+The command string will be stored in memory, then processed when a carriage return character (0x0D) is received.
 
 ##Available Commands
 ####Master pulse width
 
 **M**: Set the pulse width of the Master clock, in microseconds  
-`	Example: "M,1000<cr>" sets Master to 1ms pulse width`
----
+`Example: "M,1000<cr>" sets Master to 1ms pulse width`
+
 ####Restart
 **R**: Restart pulse output with a new period, in microseconds
 	Parameters: <period>  
@@ -40,5 +41,3 @@ Port settings: 9600 8N1
 ####Disable output
 **X**: Stop all pulse output immediately  
      `Example: "X<cr>"`
-
-**\<cr\>**: Finished sending data. Process command.
