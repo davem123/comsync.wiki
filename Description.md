@@ -1,5 +1,3 @@
-Overview
------
 The comsync pulse generator relies on the capture/compare and waveform generation features available in the XMEGA microcontroller.
 
 The main timing base is provided by a 32-bit timer (MASTER) consisting of two cascaded 16-bit "type 0" counters. By using a 32-bit counter running at 32MHz with no prescaling, an output period up to 134 seconds is possible with 31ns (1 clock cycle) resolution.
